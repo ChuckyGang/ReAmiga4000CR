@@ -1,0 +1,120 @@
+(footprint "10x13mm_v2"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at -2.88621 4.99564 180)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "49c7ef68-776c-5aeb-9cff-f3be2e20c589")
+		(effects
+			(font
+				(size 0.67879 0.73065)
+				(thickness 0.127)
+			)
+		)
+	)
+	(property "Value" "470uF"
+		(at -0.73986 1.86427 180)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "5af2455a-e220-5b82-853d-a0918655f652")
+		(effects
+			(font
+				(size 1.10305 1.12585)
+				(thickness 0.2063)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "7c09a1ae-fb38-4af3-ae82-eccb0e8ec57b")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "e8e045b7-b74e-4efe-a901-23419f5cabd1")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_line
+		(start -3.21467 -1.98438)
+		(end -1.8653 -1.98438)
+		(stroke
+			(width 0.3)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "60f43470-f625-54f6-be2e-b0fefd1d62b2")
+	)
+	(fp_line
+		(start -2.53999 -1.34938)
+		(end -2.53999 -2.61938)
+		(stroke
+			(width 0.3)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "f77dafb1-4533-5c56-a585-120345bf07ea")
+	)
+	(fp_circle
+		(center 0.03969 -0.00002)
+		(end -4.46031 -0.00002)
+		(stroke
+			(width 0.3)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "227655d0-5aec-5cde-834d-87b6870abc95")
+	)
+	(pad "1" thru_hole circle
+		(at -2.53999 0.00002 180)
+		(size 1.5 1.5)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.3)
+		(uuid "f3ef464c-e5d7-598d-8832-741005fa8979")
+	)
+	(pad "2" thru_hole circle
+		(at 2.53999 -0.00002 180)
+		(size 1.5 1.5)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.3)
+		(zone_connect 1)
+		(thermal_bridge_width 0.5)
+		(thermal_bridge_angle 90)
+		(thermal_gap 0.4)
+		(uuid "ba4be78e-6189-57e6-9a89-b4fd4b1eae96")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/ReAmiga4000CR.3dshapes/C400A.wrl"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

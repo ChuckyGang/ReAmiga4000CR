@@ -1,0 +1,131 @@
+(footprint "TH"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at -5.74035 0.05423 270)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "8ba0c16c-21f8-59e9-938c-9e2ceb5859e0")
+		(effects
+			(font
+				(size 0.7111 0.53025)
+				(thickness 0.127)
+			)
+		)
+	)
+	(property "Value" "POLYSWITCH"
+		(at 0.05293 0.04288 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "99eae68f-b809-575d-b8f6-8640a6a1f4c0")
+		(effects
+			(font
+				(size 0.71113 0.56928)
+				(thickness 0.127)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "cc5a257e-2ee4-47df-8625-64b5db45aa0d")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "4d3c0292-3d20-46a3-89f4-7a1a534e0597")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_line
+		(start 3.79022 -1.1)
+		(end -3.79012 -1.1)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "22a7cf1a-7b00-5f8e-b1a2-53efae72b658")
+	)
+	(fp_line
+		(start 3.79022 1.1)
+		(end -3.79012 1.1)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "2f6c0692-0a1b-52ba-b8ea-60b865e0c50a")
+	)
+	(fp_arc
+		(start -3.79012 1.1)
+		(mid -4.89013 0)
+		(end -3.79012 -1.1)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "346d2b75-6eec-576e-98d6-4efea71f634a")
+	)
+	(fp_arc
+		(start 3.79022 -1.1)
+		(mid 4.89023 0)
+		(end 3.79022 1.1)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "ee33b465-7fbd-51a6-ba4c-111db84de00c")
+	)
+	(pad "1" thru_hole circle
+		(at -3.79017 0 270)
+		(size 1.5 1.5)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.3)
+		(zone_connect 1)
+		(thermal_bridge_width 0.5)
+		(thermal_bridge_angle 90)
+		(thermal_gap 0.4)
+		(uuid "f542be39-27e0-5a48-be7f-679fff62a53d")
+	)
+	(pad "2" thru_hole circle
+		(at 3.79017 0 270)
+		(size 1.5 1.5)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin 0.3)
+		(uuid "7530ca6c-4fb8-5d09-a34f-8c4f43129780")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/ReAmiga4000CR.3dshapes/F175.wrl"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

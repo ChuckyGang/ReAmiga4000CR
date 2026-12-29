@@ -1,0 +1,141 @@
+(footprint "4x5.8mm"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at -3.22258 3.24061 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "f3996081-7d90-563a-8b43-9c55a84894db")
+		(effects
+			(font
+				(size 0.67879 0.53486)
+				(thickness 0.127)
+			)
+		)
+	)
+	(property "Value" "4.7uF"
+		(at 0.03602 0.07825 90)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "4fa65ed6-c56d-56a9-9fcf-7087ac6b64b9")
+		(effects
+			(font
+				(size 0.67882 0.53209)
+				(thickness 0.127)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "ae48b59d-85d1-4a08-83f3-7a0c8be7ff67")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "7f5f2f58-13ca-4a46-b6e3-3c183e523073")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_line
+		(start -4.22675 -1.14103)
+		(end -2.52018 -2.84758)
+		(stroke
+			(width 0.3)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "b18749b8-f405-5914-a87f-23fb6bf52a6d")
+	)
+	(fp_line
+		(start -4.22675 1.08145)
+		(end -4.22675 -1.14103)
+		(stroke
+			(width 0.3)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "821aab83-88f1-5e9c-8a16-bef86e5bbc21")
+	)
+	(fp_line
+		(start -2.52018 -2.84758)
+		(end 4.26635 -2.84763)
+		(stroke
+			(width 0.3)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "18a0101c-143b-5d18-afe4-dce8622906cc")
+	)
+	(fp_line
+		(start -2.4805 2.82772)
+		(end -4.22675 1.08145)
+		(stroke
+			(width 0.3)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "33604bc1-9629-55fc-800c-73fb414589be")
+	)
+	(fp_line
+		(start 4.26635 -2.84763)
+		(end 4.26635 2.82772)
+		(stroke
+			(width 0.3)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "1db59820-83be-5332-ba90-4d71be4eb84a")
+	)
+	(fp_line
+		(start 4.26635 2.82772)
+		(end -2.4805 2.82772)
+		(stroke
+			(width 0.3)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "7d0dee84-0074-548a-aa62-e13216a20552")
+	)
+	(pad "1" smd rect
+		(at -2.16298 -0.00993)
+		(size 2.7 1.3)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.1)
+		(uuid "3ddc3cf8-af24-5146-be0f-a5fe3bf83557")
+	)
+	(pad "2" smd rect
+		(at 2.16297 0.00992)
+		(size 2.7 1.3)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.1)
+		(uuid "22f2bb8a-9843-58d6-979e-7a7acad7ba4e")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/ReAmiga4000CR.3dshapes/CP_Elec_4x5.8.wrl"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

@@ -1,0 +1,14 @@
+# only of use on John's own computer
+tools/
+build.sh
+render.sh
+LOCAL_NOTES.txt
+# Commodore schematic from amigawiki, "for private use only"
+source/A1200_R1.pdf
+source/A4000CR_Rd.pdf
+# KiCad's own scratch files
+*-backups/
+*.kicad_prl
+*.lck
+fp-info-cache
+_autosave-*

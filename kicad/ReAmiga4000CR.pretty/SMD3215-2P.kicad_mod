@@ -1,0 +1,112 @@
+(footprint "SMD3215-2P"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at -1.9117 4.10836 180)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "f8c75f4e-421c-5413-a129-464df60cf0f7")
+		(effects
+			(font
+				(size 1.1555 1.12917)
+				(thickness 0.2063)
+			)
+		)
+	)
+	(property "Value" "32768Hz"
+		(at -1.72773 2.15836 180)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "c551679b-291b-5e09-a43a-0764210f5585")
+		(effects
+			(font
+				(size 1.1555 1.12223)
+				(thickness 0.2063)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "8e4b1a71-bf34-43df-ae97-3350a67a9d55")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "6355ba64-441a-4dfe-b528-3a10a6d32aac")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_line
+		(start -1.74943 -0.9001)
+		(end 1.75015 -0.9001)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "6b51daf4-2e27-5227-bf55-67334968351b")
+	)
+	(fp_line
+		(start -1.74943 0.89995)
+		(end -1.74943 -0.9001)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "10e2755e-e144-5751-8f28-17f11cba707f")
+	)
+	(fp_line
+		(start 1.75015 -0.9001)
+		(end 1.75015 0.89995)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "59a5844f-4983-5c95-aa0c-f7fdf9e7194e")
+	)
+	(fp_line
+		(start 1.75015 0.89995)
+		(end -1.74943 0.89995)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "f09c0eae-71e9-5f78-b4dd-950d8f82de19")
+	)
+	(pad "1" smd rect
+		(at -1.25 0 180)
+		(size 1 1.8)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.1)
+		(uuid "f45eaaad-97a5-57ad-93a9-4cdeed95a91c")
+	)
+	(pad "2" smd rect
+		(at 1.25 0 180)
+		(size 1 1.8)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.1)
+		(uuid "a5670e0d-7ee8-5a25-a421-00ad82fcb8d1")
+	)
+	(embedded_fonts no)
+)

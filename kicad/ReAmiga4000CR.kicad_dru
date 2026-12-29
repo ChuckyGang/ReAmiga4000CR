@@ -1,0 +1,3 @@
+(version 1)
+# the planes stay 0.3 mm inside the board edge; Sprint let them run past it
+(rule plane_edge (condition "A.Type=='Zone'") (constraint edge_clearance (min 0.3mm)))

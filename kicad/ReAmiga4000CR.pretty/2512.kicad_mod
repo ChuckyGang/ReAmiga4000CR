@@ -1,0 +1,121 @@
+(footprint "2512"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 5.27201 -0.01433 90)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "46d2f02c-3e18-563a-8d98-60793cbddd35")
+		(effects
+			(font
+				(size 0.71113 0.51851)
+				(thickness 0.127)
+			)
+		)
+	)
+	(property "Value" "20R_BIG"
+		(at -0.04056 0.01508 90)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "d01e0260-af45-53a2-91e6-66b69d3eb2fa")
+		(effects
+			(font
+				(size 0.64929 0.56312)
+				(thickness 0.127)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "d62f6496-69e7-41a8-82dd-f4fddcd7b1ee")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "d0378d59-6940-4d5e-80ce-1e76e7d68715")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_line
+		(start -4.63992 -1.9)
+		(end 4.66693 -1.9)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "98c606c6-8f05-5ace-8257-e94ae1cc5633")
+	)
+	(fp_line
+		(start -4.63992 1.9)
+		(end -4.63992 -1.9)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "f4dbab36-3a4f-5a4c-b9f6-3da86ff4b363")
+	)
+	(fp_line
+		(start 4.66693 -1.9)
+		(end 4.66693 1.9)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "b926d9fa-b740-5b82-a8da-fc0d87327791")
+	)
+	(fp_line
+		(start 4.66693 1.9)
+		(end -4.63992 1.9)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "6b94d236-2aef-5248-9470-2efc4a097614")
+	)
+	(pad "1" smd rect
+		(at -3.04307 0 90)
+		(size 3.2 2.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.1)
+		(uuid "99af723e-b278-54cd-801b-b8bfacd5dc2c")
+	)
+	(pad "2" smd rect
+		(at 3.04308 0 90)
+		(size 3.2 2.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.1)
+		(uuid "d194d99e-0d0b-5a00-85fe-1a00d546b56e")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/ReAmiga4000CR.3dshapes/R_2512_6332Metric.wrl"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

@@ -1,0 +1,62 @@
+(footprint "Hole"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "9815e489-cbce-5960-ad9e-f77c79422338")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" ""
+		(at 0 1.5 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "bb95ee95-5a8a-5588-b886-e8a26655d13e")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "04480d4a-4111-4973-944e-4002a65bcc51")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "8b653104-baad-473c-8f10-b62bad8f0e6e")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole board_only exclude_from_pos_files exclude_from_bom)
+	(pad "" np_thru_hole circle
+		(at 0 0)
+		(size 3.8 3.8)
+		(drill 3.8)
+		(layers "*.Cu")
+		(uuid "d60751bc-54ba-5bc4-aa77-af0acc7bf7c4")
+	)
+	(embedded_fonts no)
+)
